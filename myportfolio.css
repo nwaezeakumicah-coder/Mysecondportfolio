@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100vw;
+    display: flex;
+    background: red;
+    align-items: center;
+    gap: 30px;
+    position: sticky;
+    /* margin-top: 20px;
+    margin-bottom: 20px; */
+    justify-content: center;
+    background-position: cover;
+    padding-bottom: 20px;
+    padding-top: 20px;   
+}
+
+
+header img{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    
+    
+}
+header a{
+    text-decoration: none;
+    color: #fff;
+}
+header .active{
+    color: blue;
+}
+.sect{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(247, 220, 229);
+    
+}
+.sect{
+    height: 100vh;
+    width: 100vw;
+}
+
+
+.grand{
+    display: flex;
+    align-content: center;
+    /* justify-content: center; */
+    justify-content: center;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* flex-direction: row-reverse; */
+    
+    
+    
+}
+
+.text{
+   margin-left: 10px;
+    padding-top: 100px;
+    line-height: 40px;
+    align-items: center;
+    background-color: rgba(236, 233, 239, 0.185)
+    
+}
+.text h1{
+    color: #130101;
+    font-weight: bolder;
+    font-size: 40px;
+}
+
+
+.grand img{
+    border-radius: 20px;
+    margin-right: 30px;
+    height: 400px;
+    margin-top: 35px;
+    margin-left: 50px;
+}
+.text2{
+    background-color: red;
+    border-radius: ;
+    
+}
+.grand button{
+    background-color: red;
+    border: none;
+    border-radius: 4px;
+    height: 40px;
+    width: 110px;
+    color: white;
+    font: bold;
+    font-weight: 40;
+    cursor: pointer;
+    transition: background-color 0.4s ease, transform 0.2s ease;
+}
+.spagrand{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 90px;
+    size: 3px;
+    
+}
+.spa1:hover button{
+    background: linear-gradient(270deg, blue,red);
+    
+    
+}
+.spa2:hover button{
+    background: linear-gradient(270deg, blue,red);
+}
+.spa3:hover button{
+    background: linear-gradient(270deg, blue,red);
+}
+/* Responsive for small scrreens */
+
+@media screen and (max-width: 800px) {
+    .text{
+        flex: 50%;
+        max-width: 100%;
+     .image{
+        flex: 50%;
+        max-width: 100%;   
+    }
+    body{
+        background: pink;
+    }
+    /* @media (min-width: 760px) {
+        body{
+            background: pink;
+        }
+    } */
+    
+}
+
+}
+@media(max-width: 700px){
+    .text h3{
+        color: blue;
+        font-size: 30px;
+    }
+}
